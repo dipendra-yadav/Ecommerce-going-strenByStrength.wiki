@@ -2,4 +2,7 @@
 
 ***
 
-This repository demonstrates the  developing stages  of Ecommerce Project using Spring4/(JPA/Hibernate4)/Maven3.x
+This repository demonstrates the  developing stages  of Ecommerce Project using Eclipse/Java 8/Spring4/(JPA/Hibernate4)/Maven3.x/Tomcat9.0
+
+
+ 
