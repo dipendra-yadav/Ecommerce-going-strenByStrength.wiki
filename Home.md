@@ -8,6 +8,6 @@ This repository demonstrates the  developing stages  of Ecommerce Project using 
 * Fetch ApplicationContext
 * moved to signUp-signIn
 * Externalization of Bean Properties
-* i18,i10 implementation
+* i18,i10 implementation(that is, make it able to support virtually any language, timezone or local setting. )
 
  
