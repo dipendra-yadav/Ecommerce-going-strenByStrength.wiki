@@ -4,8 +4,10 @@
 
 This repository demonstrates the  developing stages  of Ecommerce Project using Eclipse/Java 8/Spring4/(JPA/Hibernate4)/Maven3.x/Tomcat9.0
 
-* We started with out first ever SpringwebMvc-xml Based Configuration  application  up and running
+* We started with out first ever SpringWebMvc-xml Based Configuration Application  up and running
 * Fetch ApplicationContext
-
+* moved to signUp-signIn
+* Externalization of Bean Properties
+* i18,i10 implementation
 
  
