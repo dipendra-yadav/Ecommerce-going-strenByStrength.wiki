@@ -10,5 +10,6 @@ This repository demonstrates the  developing stages  of Ecommerce Project using 
 * Externalization of Bean Properties
 * i18,i10 implementation(that is, make it able to support virtually any language, timezone or local setting. )i.e Acessing  message Resource Bundle(Acessing Lables+ Acessing Error messages)
  * spring java Mail API
+*  Adding spring security
 
  
